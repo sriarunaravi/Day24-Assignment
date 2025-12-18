@@ -1,0 +1,12 @@
+create database if not exists shopping;
+use shopping;
+show databases;
+create table Delivery(
+User_Id int unique,
+Shipping_Id int unique,
+Shipping_Address varchar(500) not null,
+Total_price float not null check(Total_price!=0)
+);
+desc Delivery;
+insert into Delivery values(1,11,'abc',100.0),(2,22,'def',200),(3,33,'ghi',300),(4,44,'jkl',400),(5,55,'mno',500),(6,66,'pqr',600),(7,77,'stu',700),(8,88,'vwx',800),(9,99,'yza',900),(10,100,'acd',1000);
+select*from Delivery;
